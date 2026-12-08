@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#090B0E"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" stroke="#1F2733" stroke-width="4"/>
+  <!-- Parachute canopy -->
+  <path d="M128 214C128 136 185 88 256 88C327 88 384 136 384 214H128Z" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M256 88V214" stroke="#10B981" stroke-width="10" stroke-linecap="round"/>
+  <path d="M190 104C202 142 206 178 206 214" stroke="#10B981" stroke-width="10" stroke-linecap="round"/>
+  <path d="M322 104C310 142 306 178 306 214" stroke="#10B981" stroke-width="10" stroke-linecap="round"/>
+  <!-- Suspension lines -->
+  <path d="M140 214L238 332" stroke="#9CA3AF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M206 214L246 332" stroke="#9CA3AF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M306 214L266 332" stroke="#9CA3AF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M372 214L274 332" stroke="#9CA3AF" stroke-width="8" stroke-linecap="round"/>
+  <!-- Exit swoosh arrow -->
+  <path d="M196 364H316" stroke="#F97066" stroke-width="16" stroke-linecap="round"/>
+  <path d="M286 334L318 364L286 394" stroke="#F97066" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

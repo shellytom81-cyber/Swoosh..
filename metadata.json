@@ -1,0 +1,6 @@
+{
+  "name": "1..2..3..Swoosh!",
+  "description": "Offline-capable social parachute PWA with stealth Party Shield, fake calls, disguised WhatsApp alerts, formal leave PDF studio, ambient soundboard, and Alibi Vault.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
